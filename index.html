@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seven A.M. Running Club</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#064078',
+            ice: '#B9E6FF',
+          },
+          fontFamily: {
+            sans: ['Helvetica Neue', 'Helvetica', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white antialiased">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between h-18 px-20 bg-[#181818]" style="height:72px;">
+    <svg width="207" height="46" viewBox="0 0 820 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M82.755 109.441C82.755 113.181 83.394 116.373 84.67 119.017C85.947 121.662 87.726 123.851 90.006 125.584C92.286 127.226 94.885 128.457 97.803 129.278C100.813 130.007 104.05 130.372 107.516 130.372C111.255 130.372 114.447 129.962 117.092 129.141C119.737 128.229 121.88 127.089 123.522 125.721C125.163 124.353 126.349 122.802 127.079 121.069C127.808 119.245 128.173 117.421 128.173 115.597C128.173 111.858 127.307 109.122 125.574 107.389C123.932 105.565 122.108 104.289 120.102 103.559C116.636 102.282 112.578 101.097 107.926 100.002C103.366 98.817 97.712 97.312 90.963 95.488C86.768 94.393 83.257 92.98 80.43 91.247C77.694 89.423 75.505 87.416 73.863 85.228C72.222 83.039 71.036 80.713 70.306 78.251C69.668 75.788 69.349 73.281 69.349 70.727C69.349 65.802 70.352 61.561 72.358 58.004C74.456 54.356 77.192 51.347 80.566 48.976C83.941 46.604 87.771 44.871 92.058 43.777C96.344 42.592 100.676 41.999 105.054 41.999C110.161 41.999 114.949 42.683 119.418 44.051C123.978 45.328 127.945 47.288 131.319 49.933C134.785 52.578 137.521 55.861 139.527 59.783C141.534 63.613 142.537 68.082 142.537 73.189H125.437C124.981 66.896 122.838 62.473 119.007 59.92C115.177 57.275 110.298 55.952 104.37 55.952C102.363 55.952 100.311 56.18 98.214 56.636C96.116 57.001 94.201 57.685 92.468 58.688C90.735 59.6 89.276 60.877 88.09 62.519C86.996 64.16 86.449 66.212 86.449 68.675C86.449 72.141 87.498 74.876 89.595 76.883C91.784 78.798 94.611 80.257 98.077 81.26C98.442 81.352 99.855 81.762 102.318 82.492C104.871 83.13 107.698 83.86 110.799 84.68C113.9 85.501 116.91 86.322 119.828 87.143C122.838 87.873 124.981 88.42 126.258 88.784C129.45 89.788 132.231 91.156 134.603 92.889C136.974 94.621 138.935 96.628 140.485 98.908C142.127 101.097 143.312 103.468 144.042 106.021C144.863 108.575 145.273 111.129 145.273 113.682C145.273 119.154 144.133 123.851 141.853 127.773C139.664 131.603 136.746 134.75 133.098 137.212C129.45 139.674 125.3 141.453 120.649 142.547C115.998 143.733 111.255 144.326 106.422 144.326C100.858 144.326 95.614 143.642 90.69 142.274C85.765 140.906 81.478 138.808 77.83 135.981C74.182 133.154 71.264 129.551 69.075 125.174C66.886 120.705 65.746 115.461 65.655 109.441H82.755ZM150.668 44.324H220.984V59.099H167.768V84.68H217.016V98.634H167.768V127.226H221.941V142H150.668V44.324ZM216.18 44.324H233.964L258.451 121.617H258.725L283.759 44.324H301.133L267.753 142H248.738L216.18 44.324ZM301.314 44.324H371.63V59.099H318.415V84.68H367.663V98.634H318.415V127.226H372.588V142H301.314V44.324ZM377.223 44.324H395.28L439.877 116.281H440.151V44.324H456.43V142H438.373L393.912 70.18H393.502V142H377.223V44.324ZM521.684 44.324H539.879L577.499 142H559.168L550.002 116.145H511.014L501.848 142H484.201L521.684 44.324ZM515.665 103.149H545.488L530.85 61.151H530.44L515.665 103.149ZM584.475 123.532H603.49V142H584.475V123.532ZM613.657 44.324H637.734L664.684 120.796H664.957L691.223 44.324H715.026V142H698.747V66.623H698.473L671.387 142H657.296L630.21 66.623H629.936V142H613.657V44.324ZM724.968 123.532H743.983V142H724.968V123.532Z" fill="#FFFFFF"/>
+    </svg>
+
+    <div class="flex items-center gap-9">
+      <a href="#" class="text-white text-sm font-medium tracking-wide">About</a>
+      <a href="#" class="text-white text-sm font-medium tracking-wide">Events</a>
+      <a href="#" class="text-white text-sm font-medium tracking-wide">Training</a>
+      <a href="#" class="text-white text-sm font-medium tracking-wide">Community</a>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <a href="#" class="text-white text-sm font-medium tracking-wide">Download App</a>
+      <a href="#" class="bg-[#B9E6FF] text-[#121619] text-sm font-bold tracking-wide px-[22px] py-2.5 rounded-sm">
+        Join the Club
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="flex items-center justify-between px-20 pt-12 overflow-hidden min-h-[calc(100vh-72px)]">
+    <div class="flex flex-col max-w-[620px]">
+      <p class="text-[11px] font-bold tracking-[0.2em] uppercase text-[#121619] mb-7">
+        Est. 2026 · San Francisco
+      </p>
+      <h1 class="text-[94px] leading-[80px] tracking-tight font-bold uppercase text-[#121619] mb-2">Run</h1>
+      <h1 class="text-[94px] leading-[80px] tracking-tight font-bold uppercase text-[#121619] mb-2">better</h1>
+      <h1 class="text-[94px] leading-[80px] tracking-tight font-medium italic uppercase text-[#064078] mb-9">Together.</h1>
+      <p class="text-lg leading-[30px] text-[#121619] opacity-85 max-w-[440px] mb-12">
+        A community built for runners of every pace. Weekly group runs, race training plans, and the people who make every mile worth it.
+      </p>
+      <a href="#" class="inline-block bg-[#B9E6FF] text-[#121619] text-[15px] font-bold tracking-wide px-9 py-4 rounded-sm self-start">
+        Join the Club
+      </a>
+    </div>
+
+    <div
+      class="w-[527px] h-[702px] bg-cover bg-center rounded-sm shrink-0"
+      style="background-image: url('Assets/pablo running.jpg');"
+    ></div>
+  </section>
+
+</body>
+</html>
